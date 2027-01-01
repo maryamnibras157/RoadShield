@@ -1,0 +1,58 @@
+# Environments and secrets
+.env
+.env.local
+.env.*.local
+*.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Node / Frontend
+node_modules/
+dist/
+dist-ssr/
+*.local
+npm-debug.log*
+
+# Data artifacts (never commit raw/processed datasets or generated reports)
+data_pipeline/raw/*
+!data_pipeline/raw/.gitkeep
+data_pipeline/interim/*
+!data_pipeline/interim/.gitkeep
+data_pipeline/processed/*
+!data_pipeline/processed/.gitkeep
+*.pdf
+*.csv
+*.geojson
+*.gpkg
+*.shp
+*.shx
+*.dbf
+*.prj
+*.xlsx
+*.xls
+
+# Build caches, database dumps, logs, and temporary files (keep *.sql tracked for init scripts)
+*.tsbuildinfo
+*.dump
+*.backup
+*.sql.gz
+*.log
+*.tmp
+*.sqlite*
+*.db
+coverage/
+backups/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

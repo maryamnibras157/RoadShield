@@ -1,0 +1,84 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body,
+  #root {
+    min-height: 100%;
+  }
+
+  body {
+    font-family: theme("fontFamily.sans");
+    background-color: #f4f6f8;
+    color: #0f1f33;
+  }
+
+  a:focus-visible,
+  button:focus-visible {
+    outline: 2px solid #1d4e89;
+    outline-offset: 2px;
+  }
+}
+
+/* Subtle road-network coordinate grid texture for non-map editorial headers */
+.road-grid-surface {
+  background-color: #ffffff;
+  background-image:
+    linear-gradient(to right, rgba(15, 31, 51, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(15, 31, 51, 0.04) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+
+/* Minimal dashed lane divider motif */
+.lane-divider {
+  height: 1px;
+  background-image: repeating-linear-gradient(
+    to right,
+    #cbd5e1 0,
+    #cbd5e1 8px,
+    transparent 8px,
+    transparent 16px
+  );
+}
+
+/* Ensure Leaflet map controls align cleanly with RoadShield typography */
+.leaflet-container {
+  font-family: theme("fontFamily.sans");
+  background-color: #eceff3;
+  z-index: 0;
+}
+
+/* RoadShield custom cluster badges for leaflet.markercluster */
+.rs-cluster-icon {
+  background: transparent;
+  border: none;
+}
+
+.rs-cluster-badge {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 9999px;
+  font-family: theme("fontFamily.mono");
+  font-size: 12px;
+  font-weight: 600;
+  color: #ffffff;
+  border: 2px solid #ffffff;
+  box-shadow: 0 2px 6px rgba(15, 31, 51, 0.28);
+}
+
+.rs-cluster-minor {
+  background-color: #1d4e89;
+}
+
+.rs-cluster-moderate {
+  background-color: #c25e00;
+}
+
+.rs-cluster-fatal {
+  background-color: #b42318;
+}
