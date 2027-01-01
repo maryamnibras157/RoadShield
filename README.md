@@ -1,5 +1,7 @@
 # RoadShield
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
 **Road Accident Hotspot Detection & Road Safety Intelligence Platform**
 
 RoadShield analyses authentic historical road accident records to understand accident patterns, quantify fatalities and injuries across road categories and urban/rural environments, highlight official highway blackspot references, support evidence-based road safety decisions, and generate downloadable PDF/CSV reports. Initial focus is **India**, with detailed coverage for **Tamil Nadu** wherever verified government data is available.
@@ -196,3 +198,11 @@ Public routes: `/login`, `/register`, `/forgot-password`.
 - [database/README.md](database/README.md) — PostgreSQL/PostGIS schema, constraints, indexes, and Alembic history (`0001`–`0012`)
 - [data_pipeline/README.md](data_pipeline/README.md) — Verified raw datasets, SHA-256 checksums, ETL safety rules, and commands
 - [docs/data_access_request/](docs/data_access_request/) — Formal academic request package for authorized incident-level Tamil Nadu / national GPS data
+
+---
+
+## License
+
+RoadShield's source code is licensed under the **MIT License**. See the [LICENSE](LICENSE) file in the repository root for the full license text.
+
+External datasets, geographical boundaries, and third-party resources referenced or processed by RoadShield (such as Ministry of Road Transport and Highways / `data.gov.in` statistical tables and `geoBoundaries` / `Data{Meet}` India administrative boundary polygons under `CC BY 2.5 IN`) retain their respective original licenses and usage terms. The MIT License applies to the RoadShield software only and does not override third-party data licensing requirements.
